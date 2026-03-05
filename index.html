@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Produk UMKM | Jualan Tanpa E-commerce</title>
+  <meta name="description" content="Katalog produk UMKM. Lihat produk, filter kategori, beli via Shopee, Tokopedia, atau WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky WhatsApp -->
+  <a href="#" id="wa-sticky" class="wa-sticky" aria-label="Chat WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16 0C7.164 0 0 7.164 0 16c0 2.825.736 5.49 2.022 7.784L.056 31.944l8.328-2.166A15.92 15.92 0 0016 32c8.836 0 16-7.164 16-16S24.836 0 16 0zm0 29.333c-2.614 0-5.078-.682-7.22-1.872l-.516-.306-5.34 1.39 1.424-5.2-.336-.534A13.27 13.27 0 012.667 16C2.667 8.636 8.636 2.667 16 2.667S29.333 8.636 29.333 16 23.364 29.333 16 29.333zm7.31-10.795c-.392-.196-2.314-1.14-2.67-1.27-.356-.13-.614-.196-.872.196-.26.392-1.006 1.27-1.232 1.532-.226.262-.452.295-.844.098-.392-.196-1.654-.61-3.154-1.944-1.166-1.038-1.952-2.322-2.18-2.714-.228-.392-.024-.604.168-.798.174-.174.392-.456.588-.684.196-.228.262-.392.392-.654.13-.262.065-.49-.033-.686-.098-.196-.872-2.098-1.194-2.874-.314-.756-.634-.652-.872-.664l-.226-.014c-.262 0-.686.098-1.046.49-.36.392-1.374 1.342-1.374 3.274 0 1.932 1.408 3.8 1.604 4.062.196.262 2.77 4.224 6.714 5.834.938.382 1.67.61 2.242.782.94.282 1.796.242 2.474.146.756-.106 2.314-.946 2.638-1.86.324-.914.324-1.698.228-1.86-.098-.162-.36-.262-.752-.458z"/>
+    </svg>
+    <span class="wa-sticky-text">Chat</span>
+  </a>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Katalog<span>UMKM</span></a>
+      <nav class="nav">
+        <a href="#produk">Produk</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#kontak">Kontak</a>
+        <a href="#" class="btn btn-wa nav-cta" data-wa>WhatsApp</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Menu" type="button">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-inner">
+        <p class="hero-badge">Katalog Produk</p>
+        <h1 class="hero-title">Jualan Produk Tanpa Perlu E-commerce</h1>
+        <p class="hero-desc">Lihat katalog, pilih produk, beli langsung lewat Shopee, Tokopedia, atau WhatsApp. Cocok untuk UMKM yang baru mulai jualan online.</p>
+        <a href="#produk" class="btn btn-primary btn-lg">Lihat Katalog</a>
+      </div>
+    </section>
+
+    <!-- Daftar Produk + Filter Kategori -->
+    <section class="section section-produk" id="produk">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-badge">Katalog</p>
+          <h2 class="section-title">Daftar Produk</h2>
+          <p class="section-desc">Klik produk untuk detail, gallery, dan link beli.</p>
+        </div>
+
+        <div class="filter-wrap">
+          <span class="filter-label">Kategori:</span>
+          <div class="filter-tabs" id="filter-tabs" role="tablist">
+            <button type="button" class="filter-tab active" data-category="semua" role="tab">Semua</button>
+            <!-- Tab kategori diisi oleh script.js -->
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Kartu produk diisi oleh script.js -->
+        </div>
+
+        <p class="product-empty hidden" id="product-empty">Tidak ada produk di kategori ini.</p>
+      </div>
+    </section>
+
+    <!-- Testimoni / Review -->
+    <section class="section section-testimoni" id="testimoni">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-badge">Testimoni</p>
+          <h2 class="section-title">Review Pelanggan</h2>
+          <p class="section-desc">Ulasan dari pembeli yang sudah order.</p>
+        </div>
+        <div class="grid grid-3 testimoni-grid" id="testimoni-grid">
+          <!-- Diisi script atau tetap static di bawah -->
+          <blockquote class="testimoni-card">
+            <div class="testimoni-stars">★★★★★</div>
+            <p>"Barang sampai cepat, packing rapi. Recommended!"</p>
+            <footer><strong>Budi, Jakarta</strong></footer>
+          </blockquote>
+          <blockquote class="testimoni-card">
+            <div class="testimoni-stars">★★★★★</div>
+            <p>"Responsif via WA, proses order mudah. Akan repeat order."</p>
+            <footer><strong>Dewi, Bandung</strong></footer>
+          </blockquote>
+          <blockquote class="testimoni-card">
+            <div class="testimoni-stars">★★★★★</div>
+            <p>"Kualitas sesuai foto di katalog. Mantap!"</p>
+            <footer><strong>Andi, Surabaya</strong></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="section section-kontak" id="kontak">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-badge">Kontak</p>
+          <h2 class="section-title">Hubungi Kami</h2>
+          <p class="section-desc">Order atau tanya produk via WhatsApp.</p>
+        </div>
+        <div class="kontak-grid">
+          <div class="kontak-info">
+            <div class="kontak-item">
+              <span class="kontak-icon">📞</span>
+              <div>
+                <strong>WhatsApp</strong>
+                <p>+62 812 3456 7890</p>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary btn-lg wa-cta" data-wa>Chat WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p>© 2025 Katalog UMKM. Template katalog produk — beli via Shopee, Tokopedia, WhatsApp.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Produk -->
+  <div class="modal-overlay" id="product-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Tutup">×</button>
+      <div class="modal-body">
+        <div class="product-detail-gallery" id="product-gallery">
+          <div class="gallery-main">
+            <img id="gallery-main-img" src="" alt="">
+          </div>
+          <div class="gallery-thumbs" id="gallery-thumbs"></div>
+        </div>
+        <div class="product-detail-info">
+          <p class="product-detail-category" id="detail-category"></p>
+          <h2 class="product-detail-title" id="modal-title"></h2>
+          <p class="product-detail-price" id="detail-price"></p>
+          <p class="product-detail-desc" id="detail-desc"></p>
+
+          <div class="product-buy-buttons" id="product-buy-buttons">
+            <!-- Shopee, Tokopedia, WhatsApp diisi script -->
+          </div>
+
+          <div class="product-reviews" id="product-reviews">
+            <h3>Review Produk</h3>
+            <div class="reviews-list" id="reviews-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
